@@ -80,6 +80,17 @@
             android:textColor="?attr/colorOnBackground"
             tools:text="Barny" />
 
+        <ImageButton
+            android:id="@+id/btnPrivacyPolicy"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/privacy_policy"
+            android:onClick="onPrivacyPolicyClick"
+            android:padding="12dp"
+            android:src="@drawable/ic_privacy"
+            app:tint="?attr/colorOnBackground" />
+
     </LinearLayout>
 
     <androidx.constraintlayout.widget.ConstraintLayout

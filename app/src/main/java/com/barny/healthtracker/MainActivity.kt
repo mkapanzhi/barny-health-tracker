@@ -1,8 +1,12 @@
 package com.barny.healthtracker
 
+import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.SharedPreferences
+import android.net.Uri
 import android.os.Bundle
+import android.view.View
+import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
@@ -35,6 +39,25 @@ class MainActivity : AppCompatActivity() {
 
         setupNavigation()
         applySafeArea()
+    }
+
+    fun onPrivacyPolicyClick(view: View) {
+        val language = resources.configuration.locales[0].language
+        val url = if (language == "ru") {
+            getString(R.string.privacy_policy_url_ru)
+        } else {
+            getString(R.string.privacy_policy_url_en)
+        }
+
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+        } catch (e: ActivityNotFoundException) {
+            Toast.makeText(
+                this,
+                R.string.privacy_policy_unavailable,
+                Toast.LENGTH_LONG
+            ).show()
+        }
     }
 
     private fun setupNavigation() {

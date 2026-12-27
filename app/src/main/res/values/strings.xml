@@ -32,4 +32,8 @@
     <string name="delete">Delete</string>
     <string name="error_metric_list_load">Could not load metrics. Please try again.</string>
     <string name="error_measurement_delete">Could not delete the entry. Please try again.</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_unavailable">Could not open the Privacy Policy. No browser app was found.</string>
+    <string name="privacy_policy_url_en" translatable="false">https://mkapanzhi.github.io/barny-health-tracker/privacy-policy/en.html</string>
+    <string name="privacy_policy_url_ru" translatable="false">https://mkapanzhi.github.io/barny-health-tracker/privacy-policy/ru.html</string>
 </resources>

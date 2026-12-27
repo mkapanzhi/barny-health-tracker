@@ -32,4 +32,6 @@
     <string name="delete">Удалить</string>
     <string name="error_metric_list_load">Не удалось загрузить список показателей. Попробуйте ещё раз</string>
     <string name="error_measurement_delete">Не удалось удалить запись. Попробуйте ещё раз</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+    <string name="privacy_policy_unavailable">Не удалось открыть политику конфиденциальности. Браузер не найден.</string>
 </resources>
